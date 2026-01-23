@@ -142,3 +142,5 @@ The modular and explainable approach makes the system easy to extend with advanc
 ## 📄 License
 
 This project is created for **educational and academic purposes**.
+
+Working App link : https://shopperspectrums.streamlit.app/
